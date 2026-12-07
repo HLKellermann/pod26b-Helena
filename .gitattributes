@@ -1,0 +1,2 @@
+entrega-final/entrega-t3/imagens/** filter=lfs diff=lfs merge=lfs -text
+entrega-final/entrega-t3/zips/** filter=lfs diff=lfs merge=lfs -text
